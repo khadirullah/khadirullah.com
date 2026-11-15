@@ -12,7 +12,7 @@ showTableOfContents: true
 
 {{< lead >}}
 DevOps & Cloud Engineer with 4+ years of professional IT experience and a B.Tech in Computer Science.
-I build CI/CD pipelines, manage cloud infrastructure on AWS, and automate deployments using Docker, Kubernetes, and Terraform. Recently built uptime-checker, a six-service app with a GitHub Actions DevSecOps pipeline, Trivy gates and ArgoCD deploys, and a 3-node Kubernetes cluster that comes up from a single `terraform apply`.
+I build CI/CD pipelines, manage cloud infrastructure on AWS, and automate deployments using Docker, Kubernetes, and Terraform. Recently built uptime-checker, a six-service app with a GitHub Actions DevSecOps pipeline, Trivy gates and ArgoCD deploys, an EKS cluster on AWS with Prometheus, Grafana and Alertmanager, and a 3-node Kubernetes cluster that comes up from a single `terraform apply`.
 {{< /lead >}}
 
 ---
@@ -71,6 +71,7 @@ Building CI/CD pipelines with Jenkins and GitHub Actions, provisioning Kubernete
 - Bash: system administration and deployment automation
 
 🔒 **Monitoring & Security**
+- Prometheus, Grafana, Alertmanager: PromQL alert rules, kube-state-metrics, node-exporter
 - Sentry: error tracking and incident monitoring
 - Slack: incident alerting and team notifications
 - Coral SQL: cross-source API queries (GitHub + Sentry + Slack)
@@ -91,6 +92,20 @@ In the cluster, a Sealed Secret holds the database password, default-deny Networ
 {{< github repo="khadirullah/uptime-checker" >}}
 
 [Read the full write-up](/blog/uptime-checker-devsecops-pipeline/)
+
+---
+
+### Terraform EKS Monitoring Stack
+
+An EKS cluster on AWS built with Terraform, with Prometheus, Grafana and Alertmanager running on it. Terraform creates a VPC across two availability zones with private subnets and a NAT gateway, the EKS control plane and a managed node group. kube-state-metrics and node-exporter feed five alert rules.
+
+I applied it to live AWS three times and broke it on purpose. A crashing pod fired `PodCrashLooping`, and a node with its kubelet stopped fired `NodeNotReady`. The runs found three bugs that `terraform validate` never caught. A crash alert went quiet while the pod was still crashing, Grafana ran out of memory at 512Mi, and a missing upgrade policy could have raised the control plane bill from $0.10 to $0.60 an hour.
+
+**Tech:** Terraform, AWS, EKS, VPC, IAM, Prometheus, Grafana, Alertmanager, Kubernetes
+
+{{< github repo="khadirullah/terraform-eks-monitoring" >}}
+
+[Read the full write-up](/blog/terraform-eks-monitoring-live-run/)
 
 ---
 
