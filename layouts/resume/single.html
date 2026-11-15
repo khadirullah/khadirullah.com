@@ -643,6 +643,7 @@
           <div class="entry-subtitle">Independent DevOps Practice (Self-Directed) · Remote</div>
           <ul>
             <li>Built <b>uptime-checker</b>, a six-service website monitor in Python and Go, and the <b>GitHub Actions DevSecOps pipeline</b> around it. Tests, hadolint, a <b>Trivy</b> gate on fixable HIGH and CRITICAL findings, GHCR push by commit sha, and pull-request deploys into a Kustomize overlay that <b>ArgoCD</b> syncs in waves with the migration job as a hook. Sealed Secrets, default-deny NetworkPolicies and an HPA in the cluster.</li>
+            <li>Built a <b>Terraform EKS monitoring stack</b> on AWS. Terraform builds a VPC across two availability zones with private subnets and a NAT gateway, an EKS cluster and a managed node group. <b>Prometheus</b>, <b>Grafana</b>, Alertmanager, kube-state-metrics and node-exporter run from plain manifests with five alert rules. Applied it to real AWS three times and broke it on purpose. A crashing pod fired PodCrashLooping and a stopped kubelet fired NodeNotReady. The first run found three bugs that terraform validate missed, and the second run proved the fixes.</li>
             <li>Built a <b>3-node kubeadm Kubernetes cluster</b> on QEMU/KVM provisioned entirely by <b>Terraform</b> with the libvirt provider. Cloud-init installs containerd and kubeadm, Calico runs as CNI via the Tigera operator, and workers fetch the join token over HTTP, so the build needs no SSH. One terraform apply, roughly 7 minutes to a ready cluster.</li>
             <li>Built end-to-end <b>CI/CD pipelines</b> using Jenkins and GitHub Actions — GitHub webhook trigger, SonarQube static analysis, Docker multi-stage builds, Trivy image scanning, registry push, and deployment to Kubernetes behind an AWS ELB.</li>
             <li>Provisioned <b>AWS infrastructure</b> (VPC with public and private subnets, EC2, Security Groups, ELB, S3, IAM, Route 53) using modular <b>Terraform</b> with variable files and outputs.</li>
@@ -686,7 +687,7 @@
           <span class="skill-items">Bash, Python (API integration, Flask), AutoHotkey, SQL, YAML, cron and systemd timers</span>
 
           <span class="skill-category">Monitoring & Incident Tooling</span>
-          <span class="skill-items">Sentry (error tracking), Slack (incident alerting), Coral SQL (cross-source queries), CloudWatch</span>
+          <span class="skill-items">Prometheus, PromQL, Grafana, Alertmanager, kube-state-metrics, node-exporter, Sentry (error tracking), Slack (incident alerting), Coral SQL (cross-source queries)</span>
 
           <span class="skill-category">Systems & Networking</span>
           <span class="skill-items">Linux Administration (Fedora, Debian/Ubuntu), systemd, QEMU/KVM and libvirt, DNS, TCP/IP, OpenWRT, iptables, SSL/TLS</span>
@@ -704,6 +705,12 @@
           <div class="project-name">Uptime Checker, DevSecOps Pipeline with a Real Application · <a href="https://github.com/khadirullah/uptime-checker">GitHub</a> · <a href="https://khadirullah.com/blog/uptime-checker-devsecops-pipeline/">Blog</a></div>
           <div class="project-desc">Six-service website monitor (FastAPI api, Go worker, nginx board, migration job, Postgres, Redis) built so a DevSecOps pipeline has something real to build, scan and deploy. A path-filtered GitHub Actions pipeline runs tests and hadolint, gates every image on Trivy for fixable HIGH and CRITICAL findings, pushes to GHCR by commit sha, and deploys through pull requests into a Kustomize overlay. ArgoCD syncs it in waves, with Sealed Secrets, default-deny NetworkPolicies and an HPA in the cluster.</div>
           <div class="project-tech">Python · Go · FastAPI · Docker · GitHub Actions · Trivy · GHCR · Kustomize · ArgoCD · Sealed Secrets · Kubernetes</div>
+        </div>
+
+        <div class="project-entry">
+          <div class="project-name">Terraform EKS Monitoring Stack · <a href="https://github.com/khadirullah/terraform-eks-monitoring">GitHub</a> · <a href="https://khadirullah.com/blog/terraform-eks-monitoring-live-run/">Blog</a></div>
+          <div class="project-desc">VPC, EKS cluster and node group in Terraform, plus a Prometheus, Grafana and Alertmanager stack with five alert rules. Three live runs on AWS. Both test alerts fired, and the runs found and fixed three bugs. A crash alert went quiet while the pod still crashed, Grafana ran out of memory at 512Mi, and a missing upgrade policy would have billed the control plane at $0.60 an hour instead of $0.10.</div>
+          <div class="project-tech">Terraform · AWS · EKS · VPC · IAM · Prometheus · Grafana · Alertmanager · Kubernetes</div>
         </div>
 
         <div class="project-entry">
@@ -754,7 +761,7 @@
   </div>
 
   <div class="footer-note">
-    Last updated October 2026 · Best viewed on desktop · Use "Save as PDF" for a print-ready copy
+    Last updated November 2026 · Best viewed on desktop · Use "Save as PDF" for a print-ready copy
   </div>
 </body>
 
