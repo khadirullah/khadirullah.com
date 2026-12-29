@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Can I get my files back?</title>
+<desc id="desc">Zstd, GPG and PAR2. Two missing files and four damaged files became six recovered files.</desc>
+<style>text{font-family:'Noto Sans','Segoe UI',system-ui,sans-serif}.code{font-family:'JetBrains Mono','SF Mono','Cascadia Mono','Noto Sans Mono','DejaVu Sans Mono',monospace;white-space:pre}</style>
+<rect x="0" y="0" width="1200" height="630" rx="0" fill="#11141b" />
+<text x="65" y="160" font-size="82" fill="#fffdf7" font-weight="850" text-anchor="start" letter-spacing="-2.9">Can I get</text>
+<text x="65" y="248" font-size="82" fill="#fffdf7" font-weight="850" text-anchor="start" letter-spacing="-2.9">my files</text>
+<text x="65" y="335" font-size="82" fill="#fffdf7" font-weight="850" text-anchor="start" letter-spacing="-2.9">back?</text>
+<text x="70" y="407" font-size="52" fill="#ffcd50" font-weight="750" text-anchor="start" letter-spacing="-1.8">2 missing</text>
+<text x="70" y="474" font-size="52" fill="#ff685e" font-weight="750" text-anchor="start" letter-spacing="-1.8">4 damaged</text>
+<text x="70" y="541" font-size="52" fill="#71f6b3" font-weight="750" text-anchor="start" letter-spacing="-1.8">6 recovered</text>
+<g transform="translate(598 87) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0ZM116 0V50H166" fill="none" stroke="#ffcd50" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 15"/>
+</g>
+<g transform="translate(735 87) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0ZM116 0V50H166" fill="none" stroke="#ffcd50" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="15 15"/>
+</g>
+<g transform="translate(598 249) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#ff685e"/>
+<path d="M116 0V50H166Z" fill="#b92f33"/>
+<path d="M87 32L50 111 92 104 58 189 130 80 85 88Z" fill="#fffdf7"/>
+</g>
+<g transform="translate(735 249) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#ff685e"/>
+<path d="M116 0V50H166Z" fill="#b92f33"/>
+<path d="M87 32L50 111 92 104 58 189 130 80 85 88Z" fill="#fffdf7"/>
+</g>
+<g transform="translate(598 411) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#ff685e"/>
+<path d="M116 0V50H166Z" fill="#b92f33"/>
+<path d="M87 32L50 111 92 104 58 189 130 80 85 88Z" fill="#fffdf7"/>
+</g>
+<g transform="translate(735 411) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#ff685e"/>
+<path d="M116 0V50H166Z" fill="#b92f33"/>
+<path d="M87 32L50 111 92 104 58 189 130 80 85 88Z" fill="#fffdf7"/>
+</g>
+<g transform="translate(912 87) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1049 87) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(912 249) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1049 249) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(912 411) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1049 411) rotate(0) scale(0.61)">
+<path d="M0 0H116L166 50V214H0Z" fill="#71f6b3"/>
+<path d="M116 0V50H166Z" fill="#13ab79"/>
+<path d="M28 111L69 151 135 73" fill="none" stroke="#141723" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(850 313) rotate(0) scale(0.72)">
+<path d="M0 0H66M43-23L66 0 43 23" fill="none" stroke="#fffdf7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="72" y="57" font-size="27" fill="#71f6b3" font-weight="700" text-anchor="start" class="code" letter-spacing="0">Zstd + GPG + PAR2</text>
+</svg>
