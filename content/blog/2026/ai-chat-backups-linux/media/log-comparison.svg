@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" width="600" height="282" role="img" aria-labelledby="title desc">
+  <title id="title">Which bytes did I compare?</title>
+  <desc id="desc">Both bars start with the same 27,327 bytes. The live log extends another 8,199 bytes beyond the end of the restored log.</desc>
+  <rect width="600" height="282" rx="14" fill="#0a172d"/>
+  <g font-family="'Noto Sans','Segoe UI',system-ui,sans-serif" font-size="24" font-weight="650">
+    <g fill="#f4f8ff">
+      <text x="24" y="42">Restored log</text>
+      <text x="576" y="42" text-anchor="end">27,327 bytes</text>
+      <text x="24" y="174">Live log</text>
+      <text x="576" y="174" text-anchor="end">35,526 bytes</text>
+    </g>
+    <!-- Both bars share the same scale, 552 units for 35,526 bytes. -->
+    <path d="M448.6 122V150 M448.6 181V190" stroke="#aec1dc" stroke-dasharray="4 4" stroke-width="2"/>
+    <rect x="24" y="58" width="424.6" height="64" rx="7" fill="#71e7c3"/>
+    <rect x="24" y="190" width="552" height="64" rx="7" fill="#ffc673"/>
+    <path d="M31 190H448.6V254H31Q24 254 24 247V197Q24 190 31 190Z" fill="#71e7c3"/>
+    <path d="M448.6 190V254" stroke="#0a172d" stroke-width="3"/>
+    <g text-anchor="middle" fill="#0a2134">
+      <text x="236" y="98">All 27,327 bytes</text>
+      <text x="236" y="230">Same 27,327 bytes</text>
+      <text x="512" y="219">8,199</text>
+      <text x="512" y="243" font-size="21">extra</text>
+    </g>
+  </g>
+</svg>

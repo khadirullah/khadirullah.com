@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Chats saved</title>
+<desc id="desc">An encrypted box holds three chat bubbles after a subscription ends.</desc>
+<style>text{font-family:'Noto Sans','Segoe UI',system-ui,sans-serif}.code{font-family:'JetBrains Mono','SF Mono','Cascadia Mono','Noto Sans Mono','DejaVu Sans Mono',monospace;white-space:pre}</style>
+<rect x="0" y="0" width="1200" height="630" rx="0" fill="#0a172d" />
+<text x="66" y="164" font-size="101" fill="#fffdf7" font-weight="850" text-anchor="start" letter-spacing="-3.5">Can I read</text>
+<text x="66" y="272" font-size="101" fill="#fffdf7" font-weight="850" text-anchor="start" letter-spacing="-3.5">my old</text>
+<text x="66" y="380" font-size="101" fill="#71f6b3" font-weight="850" text-anchor="start" letter-spacing="-3.5">AI chats?</text>
+<text x="74" y="490" font-size="37" fill="#fffdf7" font-weight="600" text-anchor="start" class="code" letter-spacing="0">Subscription cancelled.</text>
+<text x="74" y="544" font-size="37" fill="#71f6b3" font-weight="600" text-anchor="start" class="code" letter-spacing="0">Chats saved.</text>
+<path d="M678 260L642 93 862 43 1100 118 1138 313 903 240Z" fill="#417dec"/>
+<path d="M703 242L672 112 867 69 904 222Z" fill="#23418e"/>
+<path d="M866 69L1075 136 1105 281 900 223Z" fill="#153572"/>
+<path d="M655 301L895 221 1138 309 901 417Z" fill="#061023"/>
+<g transform="translate(820 93) rotate(10) scale(0.84)">
+<path d="M28 0H256Q284 0 284 28V98Q284 126 256 126H84L32 166V126H28Q0 126 0 98V28Q0 0 28 0Z" fill="#71f6b3"/>
+<path d="M34 44H244M34 82H178" fill="none" stroke="#129982" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(715 181) rotate(-5) scale(0.91)">
+<g transform="translate(284 0) scale(-1 1)">
+<path d="M28 0H256Q284 0 284 28V98Q284 126 256 126H84L32 166V126H28Q0 126 0 98V28Q0 0 28 0Z" fill="#559aff"/>
+<path d="M34 44H244M34 82H178" fill="none" stroke="#1c4c9e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<g transform="translate(776 258) rotate(9) scale(0.92)">
+<path d="M28 0H256Q284 0 284 28V98Q284 126 256 126H84L32 166V126H28Q0 126 0 98V28Q0 0 28 0Z" fill="#fffdf7"/>
+<path d="M34 44H244M34 82H178" fill="none" stroke="#b0c7ec" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M655 301L914 374V580L655 500Z" fill="#2863da"/>
+<path d="M914 374L1138 309V506L914 580Z" fill="#183f9e"/>
+<path d="M656 298L914 371 1137 306" fill="none" stroke="#75b3ff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(785 398) rotate(0) scale(0.93)">
+<path d="M-30 0V-32A30 30 0 0 1 30-32V0" fill="none" stroke="#ffcd50" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-51" y="-9" width="102" height="82" rx="14" fill="#ffcd50" />
+<circle cx="0" cy="22" r="10" fill="#141723"/>
+<path d="M0 23v22" fill="none" stroke="#141723" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g transform="translate(1036 430) rotate(0) scale(0.9)">
+<circle cx="0" cy="0" r="50" fill="#71f6b3"/>
+<path d="M-22 1L-6 17 24-17" fill="none" stroke="#0a172d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>
